@@ -39,3 +39,11 @@ nav a[aria-current="page"] {
     margin: 0 auto;
     padding: 24px 16px 40px;
 }
+
+.intro-section {
+    background-color: white;
+    border: 1px #cbd5e1;
+    border-radius: 8px;
+    padding: 18px;
+
+}
