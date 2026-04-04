@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220">
-  <rect width="320" height="220" rx="24" fill="#0b1220"/>
-  <rect x="64" y="48" width="88" height="72" rx="20" fill="#3776ab"/>
-  <rect x="168" y="100" width="88" height="72" rx="20" fill="#ffd43b"/>
-  <circle cx="128" cy="76" r="8" fill="#fff"/>
-  <circle cx="192" cy="144" r="8" fill="#0b1220"/>
-  <text x="160" y="202" text-anchor="middle" font-family="Arial" font-size="24" fill="#e5e7eb">Python</text>
-</svg>
