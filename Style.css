@@ -16,3 +16,21 @@ body {
     margin-bottom: 8px;
 }
 
+nav {
+    margin-top: 16px;
+}
+nav a {
+    display: inline-block;
+    margin: 4px;
+    padding: 10px 14px;
+    border: 1px solid #1e40af;
+    background-color: #dbeafe;
+    color: #1e3a8a;
+    text-decoration: none;
+    border-radius: 6px;
+
+}
+nav a:hover ,
+nav a[aria-current="page"] {
+    background-color: white;}
+    
