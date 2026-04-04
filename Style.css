@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #1f2933;
+}
+
+.site-header {
+    background-color: #1d4ed8;
+    color: white;
+    padding: 22px;
+}
+
+.site-header h1 {
+    front-size: 2rem;
+    margin-bottom: 8px;
+}
+
