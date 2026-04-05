@@ -47,3 +47,10 @@ nav a[aria-current="page"] {
     padding: 18px;
 
 }
+
+.grid-carte {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 20px;
+}
