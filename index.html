@@ -1,53 +1,91 @@
 <!DOCTYPE html>
-<html lang=""fr">
- <head> 
+<html lang="fr">
+  <head>
     <meta charset="UTF-8" />
-    <meta name=""viewport" content="width=device-width, initial-scale=1.0" /> 
-    <title>Mini projet Web - Languages de programmation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mini-projet web sur quelques langages de programmation, avec quiz et formulaire PHP."
+    />
+    <title>Mini projet Web - Langages de programmation</title>
     <link rel="stylesheet" href="style.css" />
- </head>
- <body>
+  </head>
+  <body>
     <header class="site-header">
-        <h1>Mini projet Web</h1>
-        <p>
-            Je m'appellle Oussama Taieb, etudiant en ING2 à l'ESIEE-IT et j'ai fait ce site pour m'entraîner en HTML,
-            CSS, JavaScript et PHP autour de quelques langages de programmation.
-        </p>
-        <nav aria-label="Navigation principale">
-            <a href="index.html">Accueil</a>
-            <a href="python.html">Python</a>
-            <a href="web.html">HTML / CSS / JS</a>
-            <a href="java.html">Java / JavaFX</a>
-            <a href="quiz.html">Quiz</a>
-            </nav>
-            
+      <h1>Mini projet Web</h1>
+      <p>
+        Je m’appelle Oussama, et j’ai fait ce site pour m’entraîner en HTML,
+        CSS, JavaScript et PHP autour de quelques langages de programmation.
+      </p>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="python.html">Python</a>
+        <a href="web.html">HTML / CSS / JS</a>
+        <a href="java.html">Java / JavaFX</a>
+        <a href="quiz.html">Quiz</a>
+      </nav>
     </header>
+
     <main class="page-container">
-        <section class="intro-section">
-            <h2>Contexte du projet</h2>
-            <p>
-                Dans ce projet, j’ai voulu regrouper ce que j’ai compris sur quelques
+      <section class="intro-section">
+        <h2>Contexte du projet</h2>
+        <p>
+          Dans ce projet, j’ai voulu regrouper ce que j’ai compris sur quelques
           langages de programmation. Le but n’est pas de faire un vrai site
           professionnel, mais surtout de m’entraîner à structurer des pages HTML,
           écrire un fichier CSS commun, ajouter un peu d’interactivité en
           JavaScript et traiter des formulaires avec PHP. J’ai essayé d’écrire
           les explications avec mes propres mots, comme un petit support de
           révision personnel.
-            </p>
-        </section>
+        </p>
+      </section>
 
-        <section class="grid-carte" aria-label="Présentation des langages.">
-            <article class="topic-carte">
-                <figure>
-                    <img src="img/python.svg" alt="Logo de Python" />
-                    <figcaption>Python : pratiquer pour raisonner rapidement sur un algorithme.</figcaption>
-                    </figure>
-                <p>Python</p>
-                <a class="carte-link" href="python.html">Decouvrir Python</a>
-            </article>
+      <section class="cards-grid" aria-label="Présentation des langages">
+        <article class="topic-card">
+          <figure>
+            <img src="img/python.svg" alt="Logo Python simplifié" />
+            <figcaption>Python : pratique pour raisonner rapidement sur un algorithme.</figcaption>
+          </figure>
+          <p>
+            Python m’a semblé plus facile à lire au début, donc je l’ai utilisé
+            comme point de départ pour parler de variables, boucles et fonctions.
+          </p>
+          <a class="card-link" href="python.html">Découvrir Python</a>
+        </article>
 
-        </section>
-    </main>
-        
- </body>
-</html>
+        <article class="topic-card">
+          <figure>
+            <img src="img/web.svg" alt="Icône HTML CSS JavaScript" />
+            <figcaption>HTML, CSS et JavaScript : les trois bases de ce projet web.</figcaption>
+          </figure>
+          <p>
+            J’ai retenu une séparation simple : HTML construit la structure, CSS
+            gère la mise en forme, et JavaScript ajoute le comportement dynamique.
+          </p>
+          <a class="card-link" href="web.html">Découvrir le web</a>
+        </article>
+
+        <article class="topic-card">
+          <figure>
+            <img src="img/java.svg" alt="Logo Java simplifié" />
+            <figcaption>Java, JavaFX et C : une comparaison un peu plus rigoureuse.</figcaption>
+          </figure>
+          <p>
+            Cette partie me sert à comparer un langage orienté objet comme Java,
+            une bibliothèque d’interface comme JavaFX, et C qui oblige davantage
+            à réfléchir à la mémoire.
+          </p>
+          <a class="card-link" href="java.html">Découvrir Java</a>
+        </article>
+      </section>
+
+      <section class="media-block">
+        <h2>Difficultés rencontrées</h2>
+        <p>
+          Ce qui m’a demandé le plus d’effort a été d’organiser les pages entre
+          elles, de garder une mise en page lisible en mobile et sur ordinateur,
+          et de bien distinguer ce que JavaScript fait côté navigateur par
+          rapport à PHP côté serveur.
+        </p>
+      </section>
+
