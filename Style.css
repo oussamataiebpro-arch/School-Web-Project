@@ -91,16 +91,12 @@ nav a[aria-current="page"] {
 .compare-table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 20px;
 }
 .compare-table th,
 .compare-table td {
     border: 1px solid #cbd5e1;
-    padding: 12px;
+    padding: 10px;
     text-align: left;
 }
-.compare-table th {
-    background-color: #f1f5f9;
-}
-    
+
 
