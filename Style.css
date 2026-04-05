@@ -82,12 +82,10 @@ nav a[aria-current="page"] {
 
 .lesson-article ,
 .topic-carte {
-    display: flex;
     background-color: white;
     border: 1px solid #cbd5e1;
     border-radius: 8px;
     padding: 18px;
-    gap: 18px;
 }
 
 
