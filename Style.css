@@ -54,3 +54,21 @@ nav a[aria-current="page"] {
     gap: 18px;
     margin-top: 20px;
 }
+
+.topic-carte {
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.carte-link {
+    display: inline-block;
+    margin: 8px 0;
+    padding: 10px 14px;
+    border: 1px solid #1e40af;
+    background-color: #dbeafe;
+    color: #1e3a8a;
+    text-decoration: none;
+    border-radius: 6px;
+}
