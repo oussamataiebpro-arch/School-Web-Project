@@ -7,7 +7,7 @@
 
 // c des KEY pour memoriser le score et la reponse dans le local storage du navigateur.
 const SCORE_KEY = "progweb-score";
-const RESPONSE_KEY = "progweb-reponse";
+const ANSWERS_KEY = "progweb-answers";
 
 
 
@@ -25,5 +25,17 @@ function setupQuizPage() {
     if (!scoreValue || !resetScoreBtn || answerButtons.length === 0) {
         return;
     }
+    const savedScore = Number(localStorage.getItem(SCORE_KEY) || "0");
+    const answeredQuestions = JSON.parse(localStorage.getItem(ANSWERS_KEY) || "{}");
+    scoreValue.textContent = savedScore;
+    answerButtons.forEach(button => {
+        const questionId = button.dataset.question;
+        const review = document.getElementById(`${questionId}-review`);
+        button.addEventListener("click", () => {
+            const isCorrect = button.dataset.correct === "true";
+        });
+
+    });
+
 }
 
