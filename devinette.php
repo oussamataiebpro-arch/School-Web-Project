@@ -1,0 +1,4 @@
+<?php
+$reponse = 
+$solution = 
+?>

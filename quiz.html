@@ -31,7 +31,9 @@
         <section> class="quiz-panel"
             <h2>Devinette numerique</h2>
             <form class="riddle-form" action="devinette.php" method="post">
-                <label> for=</label>
+                <label> for="riddleAnswer">Votre reponse</label>
+                <input id="riddleAnswer" name="reponse" type="number" required />
+                <button type="submit" class="submit-btn">Envoyer la reponse</button>
             </form>
         </section>
     </main>
