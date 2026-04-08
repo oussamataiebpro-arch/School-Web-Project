@@ -39,3 +39,22 @@ function setupQuizPage() {
 
 }
 
+
+function setupContactForm() {
+    const frequenceSelect = document.getElementById("frequence");
+    const newsletterRadios = document.querySelectorAll('input[name="newsletter"]');
+
+    if (!frequenceSelect || newsletterRadios.length === 0) {
+        return;
+    }
+    function updateFrequencyOptions() {
+        const selected= document.querySelector('input[name="newsletter"]:checked');
+        const wantsNewsletter = selected && selected.value === "oui";
+        frequenceSelect.required = Boolean(wantsNewsletter);
+        frequenceSelect.disabled = !wantsNewsletter;
+
+        if (!wantsNewsletter) {
+            frequenceSelect.value = "";
+        }
+    }
+}
