@@ -3,6 +3,10 @@
  <head> 
     <meta charset="UTF-8" />
     <meta name=""viewport" content="width=device-width, initial-scale=1.0" /> 
+    <meta
+        name="description"
+        content="Page pedagogique sur HTML, CSS et JavaScript pour le developpement web."
+    />
     <title>ProgWeb - HTML, CSS et JavaScript</title>
     <link rel="stylesheet" href="style.css" />
  </head>
@@ -22,8 +26,75 @@
             
     </header>
     <main class="page-container">
-      
+        <section class="cards-grid">
+            <article class="topic-card">
+                <h2>HTML</h2>
+                <p>
+                    HTML est le langage de base pour structurer le contenu d'une page web. 
+                    Il utilise des balises pour organiser les éléments comme les titres, les paragraphes, les images, etc.
+                    Donc c'est essentiel pour construire la structure de ce site.
+                </p>
+            </article>
+            <article class="topic-card">
+                <h2>CSS</h2>
+                <p>
+                    CSS est le langage de style qui permet de rendre les pages web plus attrayantes. 
+                    Il permet de définir les couleurs, les polices, les marges et la disposition des éléments. 
+                    J'ai utilisé un fichier CSS commun pour donner une apparence cohérente à toutes les pages du site.
+                </p>
+            </article>
+            <article class="topic-card">
+                <h2>JavaScript</h2>
+                <p>
+                    JavaScript est un langage de programmation qui permet d'ajouter de l'interactivité aux pages web. 
+                    J'ai utilisé JavaScript pour gérer les événements du quiz et pour sauvegarder le score dans le navigateur. 
+                    C'est un outil puissant pour rendre les sites web plus dynamiques et engageants.
+                </p>
+            </article>
+        </section>
+        <section class="lesson-article">
+            <h2>Exemple d'interaction DOM</h2>
+            <pre><code>const bouton = document.querySelector("button");
+bouton.addEventListener("click", () => {
+    alert("Evenement de click detecte !");
+});
+            </code></pre>
+            <p>
+                Ce code JavaScript ajoute un écouteur d'événement à un bouton.
+                Lorsque le bouton est cliqué, une alerte s'affiche. C'est un exemple
+                simple de comment JavaScript peut interagir avec les éléments HTML pour créer des interactions.
+            </p>
+        </section>
+        <section class="lesson-article">
+            <h2>Resume rapide</h2>
+            <table class="compare-table"
+                <thead>
+                    <tr>
+                        <th>Langage</th>
+                        <th>Rôle principal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Structure du contenu</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Presentation visuelle</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Interactivité et comportement</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
     </main>
-        
+
+    <footer class="site-footer">
+        <p>Retour sur ma partie web front-end</p>
+        <a href="contact.html">Acceder au formulaire de contact</a>
+    </footer>
  </body>
  </html>

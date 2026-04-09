@@ -19,8 +19,8 @@ figcaption,
 td {
     line-height: 1.6;
 }
-
-.site-header {
+.site-header,
+.site-footer {
     background-color: #1d4ed8;
     color: white;
     padding: 22px;
@@ -34,20 +34,31 @@ td {
 nav {
     margin-top: 16px;
 }
-nav a {
-    display: inline-block;
-    margin: 4px;
-    padding: 10px 14px;
-    border: 1px solid #1e40af;
-    background-color: #dbeafe;
-    color: #1e3a8a;
-    text-decoration: none;
-    border-radius: 6px;
-
-}
-nav a:hover ,
-nav a[aria-current="page"] {
-    background-color: white;}
+nav a,
+    .site-footer a,
+    .carte-link,
+    .submit-btn,
+    .reset-btn,
+    .answer-btn {
+        display: inline-block;
+        margin: 4px;
+        padding: 10px 14px;
+        border: 1px solid #1e40af;
+        background-color: #dbeafe;
+        color: #1e3a8a;
+        text-decoration: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    nav a:hover ,
+    nav a[aria-current="page"],
+    .site-footer a:hover,
+    .carte-link:hover,
+    .submit-btn:hover,
+    .reset-btn:hover,
+    .answer-btn:hover {
+        background-color: white;
+    }
 
 .page-container {
     max-width: 1100px;
@@ -55,13 +66,19 @@ nav a[aria-current="page"] {
     padding: 24px 16px 40px;
 }
 
-.intro-section {
+.intro-section,
+.lesson-article,
+.media-block,
+.quiz-panel,
+.result-box,
+.topic-carte,
+.question-carte {
     background-color: white;
-    border: 1px #cbd5e1;
+    border: 1px solid #cbd5e1;
     border-radius: 8px;
     padding: 18px;
-
 }
+
 
 .grid-carte {
     display: grid;
@@ -70,43 +87,41 @@ nav a[aria-current="page"] {
     margin-top: 20px;
 }
 
-.topic-carte {
-    background-color: white;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    padding: 18px;
-}
-
-.carte-link {
-    display: inline-block;
-    margin: 4px;
-    padding: 10px 14px;
-    border: 1px solid #1e40af;
-    background-color: #dbeafe;
-    color: #1e3a8a;
-    text-decoration: none;
-    border-radius: 6px;
-}
-
 .topic-carte img,
 .code-figure img {
     width: 100%;
     max-width: 180px;
     margin-bottom: 10px;
 }
-
-.lesson-article ,
-.topic-carte {
-    background-color: white;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    padding: 18px;
+.topic-carte p,
+.lesson-article p,
+.quiz-panel p,
+.result-box p,
+.media-block p,
+ul,
+.compare-table {
+    margin-top: 12px;
+}
+.lesson-article section,
+.media-block,
+.quiz-panel + .quiz-panel,
+.result-box  {
+    margin-top: 20px;
+}
+pre {
+    margin-top: 12px;
+    padding: 14px;
+    background-color: #0f172a;
+    color: #e5e7eb;
+    overflow-x: auto;
+    border-radius: 6px;
 }
 
 .compare-table {
     width: 100%;
     border-collapse: collapse;
 }
+
 .compare-table th,
 .compare-table td {
     border: 1px solid #cbd5e1;
@@ -114,12 +129,95 @@ nav a[aria-current="page"] {
     text-align: left;
 }
 
-.quiz-panel {
-    background-color: white;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    padding: 18px;
+.compare-table th {
+    background-color: #eff6ff;
 }
+
+.question-carte {
+    margin-top: 16px;
+}
+
+    border-radius: 6px;
+}
+
+.compare-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.compare-table th,
+.compare-table td {
+    border: 1px solid #cbd5e1;
+    padding: 10px;
+    text-align: left;
+}
+
+.compare-table th {
+    background-color: #eff6ff;
+}
+
+.question-carte {
+    margin-top: 16px;
+}
+
+.answer-row {
+    margin-top: 12px;
+}
+.feedback-text {
+    margin-top: 10px;
+}
+.feedback-text.correct {
+    color: #008000;
+}
+
+.feedback-text.incorrect {
+    color: #b91c1c;
+}
+
+.contact-form,
+.riddle-form {
+    display: grid;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+label,
+legend {
+    font-weight: bold;
+}
+
+input,
+select,
+fieldset {
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+}
+
+.inline-option {
+    margin-right: 14px;
+    font weight: normal;
+}
+
+.inline-option input {
+    width: auto;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+@media (min-width: 800px) {
+    .grid-carte {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+    
+
 
 
 

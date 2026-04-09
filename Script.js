@@ -60,6 +60,7 @@ function setupQuizPage() {
             if (review) {
                 review.textContent = currentAnswer[questionId].message;
                 review.className = `review-text ${currentAnswer[questionId].status}`;
+            }
         });
 
     });
