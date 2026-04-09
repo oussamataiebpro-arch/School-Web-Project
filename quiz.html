@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+        name="description"
+        content="Quiz interactif oui/non et devinette numerique sur les languages de programmmation."
+    />
     <title>ProgWeb - Quiz</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
@@ -23,19 +27,59 @@
     <main class="page-container">
         <section class="quiz-panel" aria-label="Questions oui ou non">
             <h2>Questions vrai / faux</h2>
+            <p>
+                J'ai garde les questions assez simples parce que mon but ici etait
+                surtout de tester les evenements JavaScript et la sauvegarde du score.
+            </p>
             <p>Score sauvegarde dans le navigateur : <strong id="scoreValue">0</strong></p>
+
+            <article class="question-card">
+                <h3>1. HTML est-il un langage de structuration de contenu ?</h3>
+                <div class="answer-row">
+                    <button type="button" class="answer-btn" data-correct="true" data-question="q1">Oui</button>
+                    <button type="button" class="answer-btn" data-correct="false" data-question="q1">Non</button>
+                    </div>
+                    <p class="feedback-text" id="feedback-q1"></p>
+            </article>
+
+            <article class="question-card">
+                <h3>2. CSS sert-il principalement a gerer la logique serveur ?</h3>
+                <div class="answer-row">
+                    <button type="button" class="answer-btn" data-correct="false" data-question="q2">Oui</button>
+                    <button type="button" class="answer-btn" data-correct="true" data-question="q2">Non</button>
+                </div>
+                <p class="feedback-text" id="feedback-q2"></p>
+            </article>
+
+            <article class="question-card">
+                <h3>3. Python permet-il d'ecrire des fonctions et des boucles ?</h3>
+                <div class="answer-row">
+                    <button type="button" class="answer-btn" data-correct="true" data-question="q3">Oui</button>
+                    <button type="button" class="answer-btn" data-correct="false" data-question="q3">Non</button>
+                </div>
+                <p class="feedback-text" id="feedback-q3"></p>
+            </article>
 
             <button type="button" class="reset-btn" id="resetScoreBtn">Réinitialiser le score</button>
         </section>
         
         <section> class="quiz-panel"
             <h2>Devinette numerique</h2>
+            <p>
+                Petite devinette : combien de langages sont utilises dans ce projet si
+                on compte HTML, CSS, JavaScript et PHP ?
+            </p>
             <form class="riddle-form" action="devinette.php" method="post">
-                <label> for="riddleAnswer">Votre reponse</label>
+                <label for="riddleAnswer">Votre réponse</label>
                 <input id="riddleAnswer" name="reponse" type="number" required />
-                <button type="submit" class="submit-btn">Envoyer la reponse</button>
+                <button type="submit" class="submit-btn">Envoyer la réponse</button>
             </form>
         </section>
     </main>
+
+    <footer class="site-footer">
+        <p>Projet web HTML / CSS / JavaScript / PHP</p>
+        <a href="contact.html">Acceder au formulaire de contact</a>
+    </footer>
   </body>
 </html>

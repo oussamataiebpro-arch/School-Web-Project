@@ -3,6 +3,10 @@
  <head> 
     <meta charset="UTF-8" />
     <meta name=""viewport" content="width=device-width, initial-scale=1.0" /> 
+    <meta
+        name="description"
+        content="Page pedagogique presentant le langage Python, sa syntaxe et ses usages."
+    />
     <title>ProgWeb - Python</title>
     <link rel="stylesheet" href="style.css" />
  </head>
@@ -18,17 +22,62 @@
             <a href="web.html">HTML / CSS / JS</a>
             <a href="java.html">Java / JavaFX</a>
             <a href="quiz.html">Quiz</a>
-            </nav>
-            
+            </nav> 
     </header>
     <main class="page-container">
         <article class="lesson-article">
-            <h2>Pourquoi Python ?</h2>
+            <h2>Ce que j'ai compris</h2>
             <p>
-                J'ai choisi Python pour sa syntaxe claire et sa grande lisibilité, ce qui facilite la compréhension des concepts de programmation. De plus, Python est un langage polyvalent utilisé dans de nombreux domaines, ce qui en fait un excellent choix pour apprendre les bases de la programmation.
+                Python m'a paru plus simple a prendre en main que C ou Java au debut:
+                Franchement, le fait de ne pas ecrire beaucoup de syntaxe partout aide
+                a se concentrer sur l'algorithme: Apres; ca peut aussi cacher certaines
+                notions importantes si on reste uniquement sur Python.
             </p>
+
+            <figure class="code-figure">
+                <img src="img/python.svg" alt="Illustration du langage Python" />
+                <figcaption>Python privilegie souvent une ecriture courte et lisible.</figcaption>
+            </figure>
+            <section>
+                <h2>Notions importantes</h2>
+                <ul>
+                    <li>variables, conditions, boucles, fonctions</li>
+                    <li>listes et dictionnaires</li>
+                    <li>un peu de programmation orientee objet</li>
+                    <li>import de modules quand on veut reutiliser du code</li>
+                </ul>
+            </section>
+            <section>
+                <h2>Mon avis</h2>
+                <p>
+                    Pour moi Python est tres bien pour commencer, mais si on veut mieux
+                    comprendre ce qui se passe derriere, il faut aussi regarder des
+                    langages plus stricts. Sinon on a parfois l'impression que tout est
+                    "magique":
+                </p>
+            </section>
+
+            <section>
+                <h2>Exemple de code</h2>
+                <pre><code>def factorielle(n):
+    resultat = 1
+    for i in range(2, n + 1):
+        resultat *= i
+    return resultat
+print(factorielle(5))  </code></pre>
+                <p>
+                    J'ai mis cet exemple parce qu'il est court et qu'il montre quand meme
+                    une fonction, une boucle et une variable accumulatrice.
+                </p>
+            </section>
         </article>
     </main>
+
+    <footer class="site-footer">
+        <p>Projet web HTML / CSS / JavaScript - ESIEE IT 2026</p>
+        <a href="contact.html">Acceder au formulaire de contact</a>
+    </footer>
         
  </body>
  </html>
+ 

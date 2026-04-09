@@ -3,6 +3,10 @@
  <head> 
     <meta charset="UTF-8" />
     <meta name=""viewport" content="width=device-width, initial-scale=1.0" /> 
+    <meta
+        name="description"
+        content="Presentation pedagogique de Java, JavaFX et C pour comparer des langages compiles et orientes objet."
+    />
     <title>ProgWeb - Java / JavaFX et C</title>
     <link rel="stylesheet" href="style.css" />
  </head>
@@ -18,12 +22,67 @@
             <a href="web.html">HTML / CSS / JS</a>
             <a href="java.html" aria-current="page">Java / JavaFX</a>
             <a href="quiz.html">Quiz</a>
-            </nav>
+        </nav>
             
     </header>
     <main class="page-container">
-      
+        <article class="lesson-article">
+            <figure class="code-figure">
+                <img src="img/java.svg" alt="Illustration de Java" />
+                <figcaption>Java est fortement type et base sur la JVM.</figcaption>
+            </figure>
+            <section>
+                <h2>Java</h2>
+                <p>
+                    Java m'a paru plus rigoureux que Python, car il faut declarer les
+                    types et organiser le code avec des classes et des methodes. Au 
+                    debut c'est plus lourd, mais cela force a structurer davantage.
+                </p>
+            </section>
+            <section>
+                <h2>JavaFX</h2>
+                <p>
+                    JavaFX est une librairie pour faire des interfaces graphiques en Java.
+                    Je l'ai trouvee assez simple a utiliser pour faire des fenetres, boutons
+                    et autres composants. C'est un bon moyen de rendre les programmes Java
+                    plus interactifs.
+                </p>
+            </section>
+            <section>
+                <h2>C</h2>
+                <p>
+                    C est un langage plus bas niveau que Java, qui ne gère pas la mémoire
+                    automatiquement. Cela le rend plus rapide dans certains cas, mais aussi plus
+                    difficile à maîtriser. C'est un bon langage pour comprendre les concepts de base
+                    de la programmation, mais il est moins adapté pour les projets complexes.
+                </p>
+            </section>
+
+            <section>
+                <h2>Difficulte personnelle</h2>
+                <p>
+                    J'ai trouve que Java et C etaient plus difficiles a apprendre que Python,
+                    surtout a cause de la syntaxe plus stricte et de la gestion de la memoire.
+                    Cependant, cela m'a aussi permis de mieux comprendre ce qui se passe
+                    derriere les scenes, et d'apprecier la simplicite de Python pour les debuts.
+                </p>
+            </section>
+
+            <section>
+                <h2>Exemple Java</h2>
+                <pre><code>public class Main {
+    public static void main(String[] args) {
+        System.out.println("Bonjour, Java!");
+    }
+    }</code></pre>
+
+            </section>
+        </article>
     </main>
         
+    <footer class="site-footer">
+        <p>Projet web HTML / CSS / JavaScript - ESIEE IT 2026</p>
+        <a href="contact.html">Acceder au formulaire de contact</a>
+        </footer>
  </body>
  </html>

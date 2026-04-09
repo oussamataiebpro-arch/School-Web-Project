@@ -27,16 +27,52 @@ function setupQuizPage() {
     }
     const savedScore = Number(localStorage.getItem(SCORE_KEY) || "0");
     const answeredQuestions = JSON.parse(localStorage.getItem(ANSWERS_KEY) || "{}");
+    // maj score affichage au chargement de la page
     scoreValue.textContent = savedScore;
+
     answerButtons.forEach(button => {
         const questionId = button.dataset.question;
         const review = document.getElementById(`${questionId}-review`);
+
+        if (answeredQuestions[questionId] && review) {
+            review.textContent = answeredQuestions[questionId].message;
+            review.className = `review-text ${answeredQuestions[questionId].status}`;
+        }
         button.addEventListener("click", () => {
             const isCorrect = button.dataset.correct === "true";
+            const currentAnswer = JSON.parse(localStorage.getItem(ANSWERS_KEY) || "{}");
+            let score = Number(localStorage.getItem(SCORE_KEY) || "0");
+
+            if (!currentAnswer[questionId] && isCorrect) {
+                score += 1;
+            } 
+
+            currentAnswer[questionId] = {
+                status: isCorrect ? "correct" : "incorrect",
+                message: isCorrect ? "Bonne réponse !" : "Mauvaise réponse."
+            };
+            
+            localStorage.setItem(SCORE_KEY, String(score));
+            localStorage.setItem(ANSWERS_KEY, JSON.stringify(currentAnswer));
+
+            scoreValue.textContent = score;
+
+            if (review) {
+                review.textContent = currentAnswer[questionId].message;
+                review.className = `review-text ${currentAnswer[questionId].status}`;
         });
 
     });
 
+    resetScoreBtn.addEventListener("click", () => {
+        localStorage.removeItem(SCORE_KEY);
+        localStorage.removeItem(ANSWERS_KEY);
+        scoreValue.textContent = "0";
+        document.querySelectorAll(".review-text").forEach(review => {
+            review.textContent = "";
+            review.className = "review-text";
+        });
+    });
 }
 
 
@@ -57,4 +93,16 @@ function setupContactForm() {
             frequenceSelect.value = "";
         }
     }
+    newsletterRadios.forEach(radio => {
+        radio.addEventListener("change", updateFrequencyOptions);
+    });
+
+    updateFrequencyOptions();
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+    setupQuizPage();
+    setupContactForm();
+});
+
+
