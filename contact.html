@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+        name="description"
+        content="Formulaire de contact du site ProgWeb traite par un script PHP en methode GET."
+    />
     <title>ProgWeb - Contact</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
@@ -36,8 +40,30 @@
                     <option value="Java">Java / JavaFX / C</option>
                     <option value="Quiz">Quiz</option>
                 </select>
+                <fieldset>
+                    <legend>Souhaitez-vous recevoir une newsletter ?</legend>
+                    <label class="inline-option">
+                        <input type="radio" name="newsletter" value="oui" required /> 
+                        Oui
+                    </label>
+                    <label class="inline-option">
+                        <input type="radio" name="newsletter" value="non" required /> 
+                        Non
+                    </label>
+                </fieldset>
+                <label for="frequence">Frequence de reception</label>
+                <select id="frequence" name="frequence" >
+                    <option value="">Aucune frequence choisie</option>
+                    <option value="Hebdomadaire">Hebdomadaire</option>
+                    <option value="Mensuelle">Mensuelle</option>
+                </select>
+                <button type="submit class="submit-btn">Envoyer</button>
             </form>
         </section>
     </main>
+    <footer class="site-footer">
+        <p>Projet web HTML / CSS / JavaScript - ESIEE IT 2026</p>
+        <a href="contact.html">Acceder au formulaire de contact</a>
+    </footer>
   </body>
 </html>
