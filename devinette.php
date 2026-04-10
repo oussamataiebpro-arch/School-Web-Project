@@ -46,7 +46,7 @@ if ($reponse === null || $reponse === false) {
     </main>
 
     <footer class="site-footer">
-      <p>Projet web HTML / CSS / JavaScript / PHP</p>
+      <p>Projet web HTML / CSS / JavaScript / PHP - ESIEE IT 2026</p>
       <a href="contact.html">Accéder au formulaire de contact</a>
     </footer>
   </body>

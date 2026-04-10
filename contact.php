@@ -61,7 +61,7 @@ $suggestion = $pages[$categorie] ?? ["label" => "page d’accueil", "url" => "in
     </main>
 
     <footer class="site-footer">
-      <p>Projet web HTML / CSS / JavaScript / PHP</p>
+      <p>Projet web HTML / CSS / JavaScript / PHP - ESIEE IT 2026</p>
       <a href="contact.html">Retour au formulaire de contact</a>
     </footer>
   </body>
