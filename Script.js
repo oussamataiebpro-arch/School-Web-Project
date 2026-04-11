@@ -32,11 +32,11 @@ function setupQuizPage() {
 
     answerButtons.forEach(button => {
         const questionId = button.dataset.question;
-        const review = document.getElementById(`${questionId}-review`);
+        document.getElementById(`feedback-${questionId}`)
 
         if (answeredQuestions[questionId] && review) {
             review.textContent = answeredQuestions[questionId].message;
-            review.className = `review-text ${answeredQuestions[questionId].status}`;
+            review.className = `feedback-text ${answeredQuestions[questionId].status}`;
         }
         button.addEventListener("click", () => {
             const isCorrect = button.dataset.correct === "true";
@@ -59,7 +59,7 @@ function setupQuizPage() {
 
             if (review) {
                 review.textContent = currentAnswer[questionId].message;
-                review.className = `review-text ${currentAnswer[questionId].status}`;
+                review.className = `feedback-text ${currentAnswer[questionId].status}`;
             }
         });
 
@@ -69,9 +69,9 @@ function setupQuizPage() {
         localStorage.removeItem(SCORE_KEY);
         localStorage.removeItem(ANSWERS_KEY);
         scoreValue.textContent = "0";
-        document.querySelectorAll(".review-text").forEach(review => {
+        document.querySelectorAll(".feedback-text").forEach(review => {
             review.textContent = "";
-            review.className = "review-text";
+            review.className = "feedback-text";
         });
     });
 }
