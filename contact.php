@@ -77,4 +77,3 @@ $suggestion = $pages[$categorie] ?? ["label" => "page d’accueil", "url" => "in
 
 
 
-?>

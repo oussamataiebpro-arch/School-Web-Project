@@ -32,7 +32,7 @@ function setupQuizPage() {
 
     answerButtons.forEach(button => {
         const questionId = button.dataset.question;
-        document.getElementById(`feedback-${questionId}`)
+        const review = document.getElementById(`feedback-${questionId}`);
 
         if (answeredQuestions[questionId] && review) {
             review.textContent = answeredQuestions[questionId].message;
