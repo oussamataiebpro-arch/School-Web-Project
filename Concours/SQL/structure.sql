@@ -60,4 +60,5 @@ CREATE TABLE IF NOT EXISTS Partie (
     id INT AUTO_INCREMENT PRIMARY KEY,
     joueur_id INT NOT NULL,
     score INT NOT NULL,
-    
+    FOREIGN KEY (joueur_id) REFERENCES Joueur(id)
+);
