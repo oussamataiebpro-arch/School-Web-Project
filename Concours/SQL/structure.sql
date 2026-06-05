@@ -62,3 +62,15 @@ CREATE TABLE IF NOT EXISTS Partie (
     score INT NOT NULL,
     FOREIGN KEY (joueur_id) REFERENCES Joueur(id)
 );
+
+INSERT INTO Partie (joueur_id, score) VALUES
+(1, 80),
+(1, 90),
+(2, 70),
+(2, 150),
+(3, 60),
+(3, 110),
+(4, 50),
+(4, 120),
+(5, 40),
+(5, 130);
