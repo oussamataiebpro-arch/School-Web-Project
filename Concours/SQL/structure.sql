@@ -74,3 +74,10 @@ INSERT INTO Partie (joueur_id, score) VALUES
 (4, 120),
 (5, 40),
 (5, 130);
+
+
+SELECT joueur.pseudo, partie.score
+FROM Partie
+JOIN joueur ON partie.joueur_id = joueur.id
+ORDER BY partie.score DESC
+LIMIT 5;
