@@ -1,5 +1,9 @@
 <?php
 require_once 'outils.php';
+$pdo = connexionBdd();
+$requete = $pdo->query('SELECT * RAND() AS hasard FROM question ORDER BY hasard LIMIT 1'
+);
+$question = $requete->fetch();
 >?
 
 <!DOCTYPE html>
