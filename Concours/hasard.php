@@ -18,5 +18,13 @@ $question = $requete->fetch();
     <p>
         <a href="index.php">Accueil</a>
     </p>
+    <?php if ($question): ?>
+        <p>
+            <?= htmlspecialchars($question['texte']) ?></p>
+    <?php else: ?>
+        <p>Aucune question disponible.</p>
+    <?php endif; ?>
+    
+
 </body>
 </html>
