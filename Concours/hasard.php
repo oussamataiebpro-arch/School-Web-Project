@@ -19,12 +19,17 @@ $question = $requete->fetch();
         <a href="index.php">Accueil</a>
     </p>
     <?php if ($question): ?>
-        <p>
-            <?= htmlspecialchars($question['texte']) ?></p>
+        <form method="post" action="hasard.php"> 
+            <p><?= htmlspecialchars($question['texte']) ?></p>
+            <input type="hidden" name="id_question" value="<?= htmlspecialchars($question['id']) ?>">
+            <button type="submit" name="reponse" value="Oui">Oui</button>
+            <button type="submit" name="reponse" value="Non">Non</button>
+            
+        </form>
     <?php else: ?>
         <p>Aucune question disponible.</p>
     <?php endif; ?>
-    
+
 
 </body>
 </html>
