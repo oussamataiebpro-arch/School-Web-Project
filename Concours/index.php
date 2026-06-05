@@ -15,5 +15,23 @@ require_once 'outils.php';
     <p>
         <a href="hasard.php">Une question au hasard</a>
     </p>
+    <h2>Top 5 des scores</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Pseudo</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            <?php foreach ($topScores as $score): ?>
+                <tr>
+                    <td><?= htmlspecialchars($score['pseudo']) ?></td>
+                    <td><?= htmlspecialchars($score['score']) ?></td>
+                </tr>
+            <?php endforeach; ?>
+        </tbody>
+    </table>    
 </body>
 </html>
