@@ -44,7 +44,7 @@ LIMIT 1;
 
 CREATE TABLE IF NOT EXISTS Joueur (
     id INT AUTO_INCREMENT PRIMARY KEY,
-    pseudo VARCHAR(50) NOT NULL,
+    pseudo VARCHAR(50) NOT NULL UNIQUE,
     code CHAR(6) NOT NULL,
     CHECK (code REGEXP '^[A-Z0-9]{6}$')
 );
@@ -54,3 +54,10 @@ INSERT INTO Joueur (pseudo, code) VALUES
 ('Anjali', 'ANJ789'),
 ('Sarah', 'SAR345'),
 ('Mohamed', 'MOH678'),
+
+
+CREATE TABLE IF NOT EXISTS Partie (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    joueur_id INT NOT NULL,
+    score INT NOT NULL,
+    
