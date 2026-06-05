@@ -1,6 +1,6 @@
 <?php
 require_once 'outils.php';
-$pdo = connexion Bdd();
+$pdo = connexionBdd();
 $requete = $pdo->query("SELECT * FROM question");
 $questions = $requete->fetchAll();
 ?>
