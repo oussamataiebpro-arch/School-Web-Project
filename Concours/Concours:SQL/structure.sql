@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS QUESTION
     points INT NOT NULL check (points >= 10 and points <= 100),
 );
 INSERT INTO QUESTION (texte, reponse_correcte, points) VALUES
-('Le langage HTML permet de structurer une page web.', ‘Oui’, 10),
+('Le langage HTML permet de structurer une page web.', 'Oui', 10),
 
 ('CSS est utilisé pour gérer le style d’une page web.', 'Oui', 10),
 
@@ -30,9 +30,9 @@ INSERT INTO QUESTION (texte, reponse_correcte, points) VALUES
 
 ('Un mot de passe doit être stocké en clair dans une base de données.', 'Non', 100);
 
-CREATE USER IF NOT EXISTS "concours_user"@"localhost" IDENTIFIED BY "concours_pass";
-GRANT ALL PRIVILEGES ON concours.* TO "concours_user"@"localhost";
-SHOW GRANTS FOR "concours_user"@"localhost";
+CREATE USER IF NOT EXISTS "usr_concours"@"localhost" IDENTIFIED BY "secret_password";
+GRANT ALL PRIVILEGES ON concours.* TO "usr_concours"@"localhost";
+SHOW GRANTS FOR "usr_concours"@"localhost";
 SELECT RAND();
 SELECT * RAND() AS hasard
 FROM QUESTION
