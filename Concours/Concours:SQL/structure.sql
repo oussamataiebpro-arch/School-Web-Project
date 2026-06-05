@@ -30,3 +30,13 @@ INSERT INTO QUESTION (texte, reponse_correcte, points) VALUES
 
 ('Un mot de passe doit être stocké en clair dans une base de données.', 'Non', 100);
 
+CREATE USER IF NOT EXISTS "concours_user"@"localhost" IDENTIFIED BY "concours_pass";
+GRANT ALL PRIVILEGES ON concours.* TO "concours_user"@"localhost";
+SHOW GRANTS FOR "concours_user"@"localhost";
+SELECT RAND();
+SELECT * RAND() AS hasard
+FROM QUESTION
+SELECT * RAND() AS hasard
+FROM QUESTION
+ORDER BY hasard ASC
+LIMIT 1;
