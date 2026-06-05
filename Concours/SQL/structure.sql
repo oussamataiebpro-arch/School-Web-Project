@@ -40,3 +40,17 @@ SELECT * RAND() AS hasard
 FROM QUESTION
 ORDER BY hasard ASC
 LIMIT 1;
+
+
+CREATE TABLE IF NOT EXISTS Joueur (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    pseudo VARCHAR(50) NOT NULL,
+    code CHAR(6) NOT NULL,
+    CHECK (code REGEXP '^[A-Z0-9]{6}$')
+);
+INSERT INTO Joueur (pseudo, code) VALUES
+('Wijdane', 'WIJ123'),
+('Yassine', 'YAS456'),
+('Anjali', 'ANJ789'),
+('Sarah', 'SAR345'),
+('Mohamed', 'MOH678'),
